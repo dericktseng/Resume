@@ -24,16 +24,15 @@
 
 %% Specify your last name(s) and first name(s) (as given in the .bib) to automatically bold your own name in the publications list. 
 %% One caveat: You need to write \bibnamedelima where there's a space in your name for this to work properly; or write \bibnamedelimi if you use initials in the .bib
-\mynames{
-    Tseng/Derick,
-}
-
 %% You can specify multiple names like this, especially if you have changed your name or if you need to highlight multiple authors. See items 6–9 in the example "Journal Articles" output.
 %% \mynames{Lim/Lian\bibnamedelima Tze,
 %%   Wong/Lian\bibnamedelima Tze,
 %%   Lim/Tracy,
 %%   Lim/L.\bibnamedelimi T.}
 %% MAKE SURE THERE IS NO SPACE AFTER THE FINAL NAME IN YOUR \mynames LIST
+\mynames{
+    Tseng/Derick,
+}
 
 % Change the fonts if you want
 \ifxetexorluatex % If you're using XeLaTeX or LuaLaTeX
@@ -101,11 +100,11 @@
 % If you're not a researcher nor an academic, you probably don't have any publications; delete this line.
 %% Sometimes when a section can't be nicely modelled with the \entry[]... mechanism; hack our own and use \input NOT \makerubric
 \input{publications}
-
+\makerubric{awards}
 \makerubric{skills}
 \makerubric{misc}
 
-\makerubric{referee}
+% \makerubric{referee}
 % \input{referee-full}
 
 \end{document}
