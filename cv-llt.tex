@@ -16,7 +16,7 @@
 \usepackage{settings}
 \usepackage{chemformula}
 \usepackage[shortlabels]{enumitem}
-\setlist[itemize]{leftmargin=*,noitemsep,nosep}
+\setlist[itemize]{leftmargin=*,noitemsep,nosep,topsep=0px,parsep=0px,partopsep=0px}
 
 % If you need to further customise your biblatex setup e.g. with \DeclareFieldFormat etc please add them here AFTER loading settings.sty. For example, to remove the default "[Online] Available:" prefix before URLs when using the IEEE style:
 \DefineBibliographyStrings{english}{url={\textsc{url}}}
@@ -38,7 +38,7 @@
 
 % Change the fonts if you want
 \ifxetexorluatex % If you're using XeLaTeX or LuaLaTeX
-  \usepackage{fontspec} 
+  \usepackage{fontspec}
   %% You can use \setmainfont etc; I'm just using these font packages here because they provide OpenType fonts for use by XeLaTeX/LuaLaTeX anyway
   \usepackage[p,osf,swashQ]{cochineal}
   \usepackage[medium,bold]{cabin}
@@ -81,7 +81,7 @@
 
   %% Next line
   % \makefield{\faGlobe}{\url{http://example.example.org/}}
-  \makefield{\faGithub}{\url{https://github.com/MetriC-DT}}
+  \makefield{\faGithub}{\href{https://github.com/dericktseng}{\texttt{dericktseng}}}
   % You can use a tabular here if you want to line up the fields.
 }
 
@@ -102,9 +102,10 @@
 % If you're not a researcher nor an academic, you probably don't have any publications; delete this line.
 %% Sometimes when a section can't be nicely modelled with the \entry[]... mechanism; hack our own and use \input NOT \makerubric
 \input{publications}
+\makerubric{teaching}
 \makerubric{awards}
-\makerubric{skills}
-\makerubric{misc}
+% \makerubric{skills}
+% \makerubric{misc}
 
 % \makerubric{referee}
 % \input{referee-full}
