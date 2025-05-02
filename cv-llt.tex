@@ -10,7 +10,7 @@
 
 
 % Default biblatex style used for the publication list is APA6. If you wish to use a different style or pass other options to biblatex you can change them here. 
-\PassOptionsToPackage{style=phys,sorting=ydnt,uniquename=init,defernumbers=true}{biblatex}
+\PassOptionsToPackage{style=chem-acs,sorting=ydnt,uniquename=init,defernumbers=true}{biblatex}
 
 % Most commands and style definitions are in settings.sty.
 \usepackage{settings}
@@ -55,8 +55,8 @@
 % \geometry{left=1cm,right=1cm,top=1.5cm,bottom=1.5cm}
 
 % Change the colours if you want
-% \definecolor{SwishLineColour}{HTML}{00FFFF}
-% \definecolor{MarkerColour}{HTML}{0000CC}
+\definecolor{SwishLineColour}{HTML}{002676}
+\definecolor{MarkerColour}{HTML}{FDB515}
 
 % Change the item prefix marker if you want
 % \prefixmarker{$\diamond$}
@@ -70,7 +70,7 @@
 
 
 \leftheader{%
-  {\LARGE\bfseries\sffamily Derick Tseng}
+  {\Huge\bfseries\sffamily Derick Tseng}
 
   \makefield{\faEnvelope[regular]}{\href{mailto:derickwtseng@berkeley.edu}{\texttt{derickwtseng@berkeley.edu}}}
   % fontawesome5 doesn't have the X icon so we use
@@ -82,7 +82,7 @@
 
   %% Next line
   % \makefield{\faGlobe}{\url{http://example.example.org/}}
-  \makefield{\faGithub[regular]}{\href{https://github.com/dericktseng}{\texttt{dericktseng}}}
+  \makefield{\faGithub[regular]}{\href{https://github.com/dericktseng}{\texttt{https://github.com/dericktseng}}}
   % You can use a tabular here if you want to line up the fields.
 }
 
